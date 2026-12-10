@@ -27,7 +27,7 @@ jobs:
 
       - name: Build APK
         run: |
-          unzip SRFinder-OpenStreetMap-Source.zip
+          unzip SRFinder-OpenStreetMap-Source-Fixed.zip
           cd SRFinder
           gradle assembleDebug
 
